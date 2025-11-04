@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thank You, Ma’am 💐</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(to bottom right, #fff5f7, #fdeef3);
+      color: #333;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      background-color: #f08080;
+      padding: 50px 20px;
+      color: white;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      position: relative;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+      animation: fadeIn 2s ease;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      animation: fadeIn 3s ease;
+    }
+
+    section {
+      padding: 40px 20px;
+    }
+
+    h2 {
+      color: #f08080;
+      font-size: 2rem;
+      margin-bottom: 20px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+    }
+
+    .photo-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .photo-gallery img {
+      width: 250px;
+      height: 180px;
+      border-radius: 15px;
+      object-fit: cover;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      transition: transform 0.4s ease;
+    }
+
+    .photo-gallery img:hover {
+      transform: scale(1.07);
+    }
+
+    .message {
+      background: white;
+      padding: 30px;
+      margin: 40px auto;
+      width: 80%;
+      max-width: 700px;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      line-height: 1.8;
+      font-size: 1.2rem;
+      animation: fadeInUp 1.5s ease;
+      transition: transform 0.3s ease;
+    }
+    .message:hover {
+      transform: scale(1.02);
+    }
+    #Machhli{
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      background: white;
+      padding: 30px;
+      margin: 40px auto;
+      width: 80%;
+      max-width: 700px;
+      font-size: 1.2rem;      
+    }
+    .xx{
+      background-color: rgb(0, 0, 0);
+      border-radius: 10px;
+      border: 0px none black;
+      color: antiquewhite;
+      font-size: 20px;
+      height: 40px;
+      width: 125px;
+      transition: 0.7s;
+    }
+    .xx:hover{
+      transform: scale(1.02);
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.438);
+    }
+    footer {
+      background-color: #f08080;
+      color: #fff;
+      padding: 20px;
+      font-size: 1rem;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+    }
+
+    .credits {
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+
+    /* Floating hearts animation */
+    .heart {
+      position: fixed;
+      bottom: 0;
+      font-size: 24px;
+      color: #ff6f91;
+      animation: floatUp 5s linear forwards;
+      z-index: 999;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-100vh) scale(1.5);
+        opacity: 0;
+      }
+    }
+
+    /* Fade animations */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Thank You, Ma’am 🌸</h1>
+    <p>A heartfelt farewell from your loving students 💖</p>
+  </header>
+
+  <section>
+    <h2>Our Memories Together</h2>
+    <div class="photo-gallery">
+      <img src="https://1drv.ms/i/c/1a67155993ba52a3/EeX_aK2SjmJEphgrw0EMVrUBFxL5twi4cntlkR9xy8JycA?e=f6eUsD"/>
+      <img src="https://source.unsplash.com/250x180/?teacher,students" alt="Memory 2" />
+      <img src="https://source.unsplash.com/250x180/?school,celebration" alt="Memory 3" />
+      <img src="https://source.unsplash.com/250x180/?friends,smile" alt="Memory 4" />
+    </div>
+  </section>
+
+  <section class="message">
+    <p>
+      Dear Ma’am,<br><br>
+      You’ve been more than a teacher — you’ve been our guide, our light,  
+      and our biggest supporter. Your patience, wisdom, and kindness  
+      have shaped our journey in the most beautiful way.  
+      <br><br>
+      We’ll always carry your lessons in our hearts.  
+      Thank you for everything! 🌼  
+      <br><br>
+      — With love, Your Students 💖
+    </p>
+  </section>
+  <Div id="Machhli">
+   <p id="present">Ma'am now You are free from Machhli Bazaar of Class 8th</p>
+ <button class="xx" type="button" onclick='document.getElementById("present").innerHTML = "Present Ma’am"'>Roll no. 23</button>
+  </Div>
+    <audio autoplay loop>
+  <source src="your-music.mp3" type="audio/mpeg">
+</audio>
+  <footer>
+    <p>Made with ❤️ by your students</p>
+    <div class="credits">Class 8th Batch - 2025-26 | G.D. Public School, Varanasi</div>
+  </footer>
+
+  <script>
+    alert("Tussi na jao")
+    // Floating heart animation
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.textContent = '💖';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (4 + Math.random() * 3) + 's';
+      document.body.appendChild(heart);
+      setTimeout(() => {
+        heart.remove();
+      }, 5000);
+    }
+
+    setInterval(createHeart, 700);
+
+    // Fade-in effect on scroll
+    const elements = document.querySelectorAll('.photo-gallery img, .message');
+    window.addEventListener('scroll', () => {
+      elements.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          el.style.opacity = 1;
+          el.style.transform = 'translateY(0)';
+          el.style.transition = 'all 1s ease';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
